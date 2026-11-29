@@ -1,5 +1,14 @@
 {
   "disable_all": false,
-  "disabled": [],
+  "disabled": [
+    "17ed61d3f0",
+    "c5746a4e57",
+    "95aa8bd445",
+    "a84ca92f93",
+    "397e203dcb",
+    "302732cae8",
+    "17e5c0277d",
+    "77e66b10bd"
+  ],
   "message": "This copy of Event Countdown Timer has been disabled. Please contact the person who gave it to you."
 }
